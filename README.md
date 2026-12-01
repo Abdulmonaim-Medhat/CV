@@ -1,61 +1,55 @@
 # 👋 Hi, I'm Abdulmonaim Medhat
 
-> **RHCSA-Certified DevOps Engineer** specializing in mission-critical telecom infrastructure, cloud migration, and automation solutions
+> **RHCSA-Certified Infrastructure & Software Delivery Engineer** moving into DevOps/SRE. Telecom and datacenter delivery, Linux, cloud, and automation.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdelmonaem-medhat)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdulmonaim-Medhat)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelmonaemmedhat@gmail.com)
 
-📍 **Location:** Giza, Egypt  
-📞 **Phone:** +201012156076
+📍 **Location:** Giza, Egypt
 
 ---
 
 ## 🎯 About Me
 
-DevOps Engineer with **2+ years** of hands-on experience delivering enterprise-scale telecom systems and cloud infrastructure. Proven track record in:
+Infrastructure is invisible until it breaks. My job is to make sure it doesn't.
 
-- 🌍 **International project leadership** across Egypt, Cameroon, and Mauritania
-- ⚡ **High-scale systems** serving **25M+ subscribers**
-- 🚀 **Accelerated delivery** - completing projects **33% faster** than planned
-- ☁️ **Cloud migration expertise** with **Azure** and **AWS**
-- 🔧 **Infrastructure automation** using **Kubernetes**, **Terraform**, and **Ansible**
+I take large telecom and datacenter projects from empty racks to customer acceptance: hardware, networking, firewalls, IaaS/PaaS/SaaS deployment, backup and HA design, and NFR testing. I've led infrastructure delivery teams as TTL, mentored interns, and bridged Chinese delivery teams and local customers in Arabic, English and French.
+
+I'm now moving into DevOps and SRE, building on RHCSA, Linux administration, Azure, Terraform, containers and CI/CD.
+
+- 🌍 **International delivery** across Egypt, Cameroon, Comoros and Mauritania
+- 🧭 **Team leadership** as TTL / Infrastructure Deployment Team Lead
+- ☁️ **Cloud migration** experience with **Azure**
+- 🔧 **Automation** with **Terraform**, **Ansible** and **Kubernetes** (lab and project work)
+- 🏅 **Future Star award**, Huawei
 
 ---
 
 ## 💼 Professional Experience
 
 ### 🏢 Software Delivery Engineer @ Huawei
-**June 2024 – Present | International Projects**
-
-```yaml
-Role: Technical Team Leader
-Team Size: 15-25 Engineers
-Systems Scale: 25M+ subscribers
-Achievement: 33% faster project delivery
-```
+**October 2024 – Present | International Projects**
 
 **🌟 Key Achievements:**
-- Led **CAMTEL NGBSS** delivery in Cameroon (2M subscribers) - finished **2 months early**
-- Managed **Telecom Egypt CBS** serving **25M subscribers** 
-- Orchestrated **1 petabyte** data migration with **zero data loss**
-- Implemented **DevOps monitoring** with Prometheus/Grafana achieving **99.9%+ uptime**
+- **Comoros (YAS OCS), Infrastructure Deployment Team Lead:** installed PR and DR hardware ahead of deadline, passed hardware and software PAT, deployed IaaS/PaaS/SaaS, designed and implemented the backup strategy, and supported NFR testing (backup, power-off, redundancy, HA)
+- **Cameroon (Camtel NGBSS), Infrastructure Deployment Team Lead:** led hardware installation to LLD, completed software installation and IoT integration with legacy systems, ran NFR testing with the customer, mentored five interns, and handed over to the local operations team
+- **Egypt (Telecom Egypt BSS Upgrade), Infrastructure Engineer:** installed and configured server, storage and network cabinets (TOR/EOR switching, firewalls, SAN), and coordinated customer and subcontractors through hardware acceptance
+- **Mauritania:** completed the project as TTL
+- Built strong customer relationships and bridged Chinese delivery teams and local customers in Arabic, English and French
+- Received the **Future Star award**
 
-### 🏢 Linux Systems Administrator @ RETC
-**January 2024 – September 2024 | Cairo, Egypt**
-
-```yaml
-Infrastructure: 50+ servers (hybrid cloud)
-Users Supported: 400-1000
-Cloud Platform: Microsoft Azure
-Downtime Reduction: 37.5%
-```
+### 🏢 Systems Administrator @ Rashideen Egypt For Trade
+**February 2024 – September 2024 | Cairo, Egypt**
 
 **🌟 Key Achievements:**
-- **Reduced backup storage by 35%** (1TB → 650GB) through intelligent policies
-- **Led Azure migration** as project owner for core business services
-- **Minimized SAP ERP downtime** from 48 hours to **30 hours** (37.5% improvement)
-- **Implemented IaC** dramatically reducing provisioning time
+- Led the **Azure migration** as project owner for core business services
+- Reduced backup storage use through smarter backup policies
+- Reduced SAP ERP migration downtime with a custom migration solution
+- Introduced Infrastructure as Code to speed up provisioning
+
+### 🎓 Course Instructor & Intern @ Information Technology Institute (ITI)
+**June 2023 – March 2024**
 
 ---
 
@@ -133,29 +127,31 @@ Downtime Reduction: 37.5%
 
 ## 🏆 Major Project Highlights
 
-### 🌍 Cameroon CAMTEL NGBSS Delivery (2025 - Present)
+### 🌍 Comoros YAS OCS (2025 – 2026)
 ```yaml
-Project Type: Next-Generation Business Support System
-Scale: 2M subscribers
-Team: 25 engineers
-Achievement: Completed 2 months early (4 months vs 6 planned)
-Technologies: Kubernetes, Prometheus, Grafana, Infrastructure Automation
+Role: Infrastructure Deployment Team Lead
+Scope: PR/DR hardware, IaaS/PaaS/SaaS deployment, backup strategy, NFR testing
+Outcome: Hardware and software PAT approved
 ```
 
-### 🇪🇬 Telecom Egypt BSS Upgrade (2024)
+### 🌍 Cameroon Camtel NGBSS (2025)
 ```yaml
-Project Type: Convergent Billing System
-Scale: 25M subscribers  
-Data Migration: 1 petabyte + 30M subscriber records
-Team: 15 engineers
-Achievement: Zero data loss, seamless integration
+Role: Infrastructure Deployment Team Lead
+Scope: Hardware installation, software installation, IoT integration, NFR testing
+Outcome: Customer acceptance and handover to local operations
+```
+
+### 🇪🇬 Telecom Egypt BSS Upgrade (2024 – 2025)
+```yaml
+Role: Infrastructure Engineer
+Scope: Server, storage and network cabinets, TOR/EOR switching, firewalls
+Outcome: Hardware acceptance
 ```
 
 ### ☁️ Infrastructure Migration to Azure (2024)
 ```yaml
-Project Type: Complete cloud migration
-Services: AD, DNS, Exchange, File Sharing + 7 others
-Achievement: 37.5% downtime reduction (48hrs → 30hrs)
+Project Type: Cloud migration
+Services: AD, DNS, Exchange, File Sharing and others
 Innovation: Custom SAP ERP migration solution
 ```
 
@@ -166,7 +162,7 @@ Innovation: Custom SAP ERP migration solution
 ### 📚 Education
 - 🎓 **Bachelor of Computer Science** | Luxor University (2017-2021)
   - **Grade:** Very Good
-  - **Final Project:** Hand gesture recognition system (94% accuracy) - **Excellent**
+  - **Final Project:** Hand gesture recognition system - **Excellent**
 
 - 🔧 **System Administration Track** | Information Technology Institute (2023)
   - Comprehensive Linux, Windows Server, and DevOps training
@@ -178,6 +174,11 @@ Innovation: Custom SAP ERP migration solution
 ![Python](https://img.shields.io/badge/CS50_Python-3776AB?style=flat-square&logo=python&logoColor=white) **CS50 Python by Harvard** (Aug 2023)
 
 ![Cisco](https://img.shields.io/badge/CCNA_v7-1BA0D7?style=flat-square&logo=cisco&logoColor=white) **Cisco CCNA v7** (Jun 2023)
+
+- CI/CD with GitLab
+- DevOps for Databases in Azure with MySQL and Terraform
+- Azure Administration Essential Training
+- Learning Jenkins
 
 ### 🎯 Pursuing Certifications (2025)
 - 🔶 **Oracle Cloud Infrastructure (OCI) Associate**
@@ -200,29 +201,13 @@ Innovation: Custom SAP ERP migration solution
 
 - 🇸🇦 **Arabic:** Native
 - 🇺🇸 **English:** Fluent
-- 🇫🇷 **French:** Learning
-
----
-
-## 📈 Career Highlights by Numbers
-
-```yaml
-👥 Team Leadership: Up to 25 engineers
-🌍 Countries Worked: Egypt, Cameroon, Mauritania  
-📊 Subscribers Served: 25M+ (Telecom Egypt)
-💾 Data Migrated: 1+ Petabytes
-⚡ Delivery Improvement: 33% faster than planned
-🛠️ Servers Managed: 50+ (hybrid cloud)
-👥 Users Supported: 1000+ across infrastructure
-💰 Cost Savings: 35% backup storage reduction
-⏱️ Downtime Reduction: 37.5% improvement
-```
+- 🇫🇷 **French:** Elementary
 
 ---
 
 ## 🚀 What I'm Working On
 
-- 🔧 **Currently:** Leading CAMTEL NGBSS delivery in Cameroon
+- 🔧 **Currently:** Infrastructure delivery projects at Huawei, moving toward DevOps/SRE
 - 📚 **Learning:** Oracle Database, Oracle Cloud, Advanced Terraform
 - 🎯 **Next Goals:** RHCE certification, CKA certification
 - 🌟 **Interests:** SRE practices, Advanced Kubernetes, GitOps
