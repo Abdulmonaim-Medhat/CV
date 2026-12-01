@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Abdulmonaim Medhat
+# 👋 Abdulmonaim Medhat
 
 > **RHCSA-Certified Infrastructure & Software Delivery Engineer** moving into DevOps/SRE. Telecom and datacenter delivery, Linux, cloud, and automation.
 
@@ -6,7 +6,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdulmonaim-Medhat)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelmonaemmedhat@gmail.com)
 
-📍 **Location:** Giza, Egypt
+📍 **Location:** Giza, Egypt  
+📄 **CV:** [Download (PDF)](./Abdulmonaim_Medhat_Resume.pdf)
 
 ---
 
@@ -18,7 +19,7 @@ I take large telecom and datacenter projects from empty racks to customer accept
 
 I'm now moving into DevOps and SRE, building on RHCSA, Linux administration, Azure, Terraform, containers and CI/CD.
 
-- 🌍 **International delivery** across Egypt, Cameroon, Comoros and Mauritania
+- 🌍 **International delivery** across Egypt, Cameroon, Comoros, Mauritania and Eritrea
 - 🧭 **Team leadership** as TTL / Infrastructure Deployment Team Lead
 - ☁️ **Cloud migration** experience with **Azure**
 - 🔧 **Automation** with **Terraform**, **Ansible** and **Kubernetes** (lab and project work)
@@ -32,10 +33,11 @@ I'm now moving into DevOps and SRE, building on RHCSA, Linux administration, Azu
 **October 2024 – Present | International Projects**
 
 **🌟 Key Achievements:**
-- **Comoros (YAS OCS), Infrastructure Deployment Team Lead:** installed PR and DR hardware ahead of deadline, passed hardware and software PAT, deployed IaaS/PaaS/SaaS, designed and implemented the backup strategy, and supported NFR testing (backup, power-off, redundancy, HA)
+- **Eritrea (Eritel CBS), Technical Team Leader (current):** leading on-site delivery of the CBS project
+- **Mauritania (Mauritel & Rimatel OCS), Technical Team Leader:** led the OCS modernization for both operators, migrating from legacy VM-based infrastructure to a new Kubernetes-based system, coordinated integration with third-party systems, ran system testing, and delivered hardware/software installation, network setup and NFR testing for Rimatel
+- **Comoros (YAS NGBSS), Technical Team Leader:** installed PR and DR hardware ahead of deadline, passed hardware and software PAT, deployed IaaS/PaaS/SaaS, designed and implemented the backup strategy, and supported NFR testing (backup, power-off, redundancy, HA)
 - **Cameroon (Camtel NGBSS), Infrastructure Deployment Team Lead:** led hardware installation to LLD, completed software installation and IoT integration with legacy systems, ran NFR testing with the customer, mentored five interns, and handed over to the local operations team
 - **Egypt (Telecom Egypt BSS Upgrade), Infrastructure Engineer:** installed and configured server, storage and network cabinets (TOR/EOR switching, firewalls, SAN), and coordinated customer and subcontractors through hardware acceptance
-- **Mauritania:** completed the project as TTL
 - Built strong customer relationships and bridged Chinese delivery teams and local customers in Arabic, English and French
 - Received the **Future Star award**
 
@@ -122,9 +124,30 @@ I'm now moving into DevOps and SRE, building on RHCSA, Linux administration, Azu
 
 ## 🏆 Major Project Highlights
 
-### 🌍 Comoros YAS OCS (2025 – 2026)
+### 🌍 Eritrea Eritel CBS (2026 – Present)
 ```yaml
-Role: Infrastructure Deployment Team Lead
+Role: Technical Team Leader
+Scope: On-site delivery of the CBS project
+Status: In progress
+```
+
+### 🌍 Mauritania Rimatel OCS (2026)
+```yaml
+Role: Technical Team Leader
+Scope: Hardware/software installation, network setup, NFR testing, OCS migration to Kubernetes
+Outcome: Delivered and completed
+```
+
+### 🌍 Mauritania Mauritel OCS (2026)
+```yaml
+Role: Technical Team Leader
+Scope: OCS migration from legacy VM-based infrastructure to Kubernetes, third-party integration, system testing
+Outcome: Delivered and completed
+```
+
+### 🌍 Comoros YAS NGBSS (2025 – 2026)
+```yaml
+Role: Technical Team Leader
 Scope: PR/DR hardware, IaaS/PaaS/SaaS deployment, backup strategy, NFR testing
 Outcome: Hardware and software PAT approved
 ```
@@ -202,7 +225,7 @@ Innovation: Custom SAP ERP migration solution
 
 ## 🚀 What I'm Working On
 
-- 🔧 **Currently:** Infrastructure delivery projects at Huawei, moving toward DevOps/SRE
+- 🔧 **Currently:** Leading the Eritel CBS project in Eritrea, moving toward DevOps/SRE
 - 📚 **Learning:** Oracle Database, Oracle Cloud, Advanced Terraform
 - 🎯 **Next Goals:** RHCE certification, CKA certification
 - 🌟 **Interests:** SRE practices, Advanced Kubernetes, GitOps
